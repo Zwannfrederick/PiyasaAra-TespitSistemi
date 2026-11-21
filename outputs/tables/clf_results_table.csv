@@ -1,0 +1,4 @@
+Model,CV PR-AUC,PR-AUC (train / test),Dealer-F1 (train / test),Eşik,Accuracy,Precision,Recall,Macro-F1,Yorum
+Baseline (Dummy most_frequent),0.102 ± 0.000,0.102 / 0.103,0.000 / 0.000,0.5,0.897,0.0,0.0,0.473,Şans seviyesi (PR-AUC ≈ Dealer oranı): alt sınır.
+RandomForest,0.364 ± 0.015,0.553 / 0.385,0.516 / 0.386,0.541,0.804,0.285,0.599,0.635,Train-test PR-AUC farkı 0.168: belirgin aşırı uyum (ezber).
+MLP (ANN),0.313 ± 0.023,0.346 / 0.322,0.358 / 0.324,0.165,0.825,0.269,0.408,0.612,Train-test PR-AUC farkı 0.025: dengeli uyum.

@@ -1,0 +1,10 @@
+model,params,cv_rmse_mean,cv_rmse_std,cv_train_rmse
+Baseline (Dummy mean),{},531155.0,34973.0,532076.0
+RandomForest,"{'regressor__model__max_features': 1.0, 'regressor__model__min_samples_leaf': 1}",172572.0,39554.0,75780.0
+RandomForest,"{'regressor__model__max_features': 0.5, 'regressor__model__min_samples_leaf': 1}",174367.0,42428.0,78442.0
+RandomForest,"{'regressor__model__max_features': 1.0, 'regressor__model__min_samples_leaf': 3}",178394.0,36683.0,122744.0
+RandomForest,"{'regressor__model__max_features': 0.5, 'regressor__model__min_samples_leaf': 3}",184034.0,39205.0,135348.0
+MLP (ANN),"{'regressor__model__alpha': 0.01, 'regressor__model__hidden_layer_sizes': (128, 64)}",145283.0,15951.0,113632.0
+MLP (ANN),"{'regressor__model__alpha': 0.0001, 'regressor__model__hidden_layer_sizes': (128, 64)}",149580.0,20587.0,118421.0
+MLP (ANN),"{'regressor__model__alpha': 0.0001, 'regressor__model__hidden_layer_sizes': (64,)}",164957.0,36713.0,119850.0
+MLP (ANN),"{'regressor__model__alpha': 0.01, 'regressor__model__hidden_layer_sizes': (64,)}",171471.0,47768.0,118810.0

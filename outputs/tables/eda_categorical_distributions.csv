@@ -1,0 +1,47 @@
+column,category,count,pct
+fuel,Diesel,3746,54.25
+fuel,Petrol,3065,44.39
+fuel,CNG,56,0.81
+fuel,LPG,38,0.55
+seller_type,Individual,6197,89.75
+seller_type,Dealer,681,9.86
+seller_type,Trustmark Dealer,27,0.39
+transmission,Manual,6321,91.54
+transmission,Automatic,584,8.46
+owner,First Owner,4225,61.19
+owner,Second Owner,1970,28.53
+owner,Third Owner,536,7.76
+owner,Fourth & Above Owner,169,2.45
+owner,Test Drive Car,5,0.07
+brand,Maruti,2158,31.25
+brand,Hyundai,1262,18.28
+brand,Mahindra,718,10.4
+brand,Tata,646,9.36
+brand,Honda,362,5.24
+brand,Ford,360,5.21
+brand,Toyota,356,5.16
+brand,Chevrolet,216,3.13
+brand,Renault,205,2.97
+brand,Volkswagen,174,2.52
+brand,Nissan,73,1.06
+brand,Skoda,70,1.01
+brand,Datsun,57,0.83
+brand,BMW,47,0.68
+brand,Mercedes-Benz,46,0.67
+brand,Fiat,44,0.64
+brand,Audi,33,0.48
+brand,Jeep,22,0.32
+brand,Mitsubishi,11,0.16
+brand,Volvo,9,0.13
+brand,Jaguar,8,0.12
+brand,Force,4,0.06
+brand,Ambassador,4,0.06
+brand,Isuzu,4,0.06
+brand,Land,3,0.04
+brand,MG,3,0.04
+brand,Daewoo,3,0.04
+brand,Kia,3,0.04
+brand,Lexus,1,0.01
+brand,Ashok,1,0.01
+brand,Opel,1,0.01
+brand,Peugeot,1,0.01

@@ -1,0 +1,4 @@
+Model,CV RMSE (bin INR),MAE (bin INR),MSE (10^9 INR²),RMSE (bin INR),R²,MAPE (%),Yorum
+Baseline (Dummy mean),531.2 ± 35.0,296.1 / 285.0,283.20 / 221.36,532.2 / 470.5,0.000 / -0.003,104.9 / 116.0,Ortalama tahmini: öğrenme yok (alt sınır).
+RandomForest,172.6 ± 39.6,30.5 / 73.2,5.46 / 18.52,73.9 / 136.1,0.981 / 0.916,6.3 / 17.6,Train-test R² farkı 0.065: hafif aşırı uyum.
+MLP (ANN),145.3 ± 16.0,57.1 / 74.4,10.75 / 26.10,103.7 / 161.6,0.962 / 0.882,12.9 / 17.0,Train-test R² farkı 0.080: hafif aşırı uyum.

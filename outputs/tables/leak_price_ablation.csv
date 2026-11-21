@@ -1,0 +1,7 @@
+model,variant,cv_pr_auc,cv_std
+RandomForest,full,0.364,0.015
+RandomForest,no_price,0.361,0.016
+RandomForest,price_only,0.268,0.019
+MLP (ANN),full,0.313,0.023
+MLP (ANN),no_price,0.335,0.023
+MLP (ANN),price_only,0.136,0.008

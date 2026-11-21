@@ -1,0 +1,7 @@
+step,rows_before,rows_after,removed,reason
+drop_exact_duplicates,8128,6926,1202,Tüm kolonları aynı olan kayıtlar aynı ilanın tekrarıdır; train/test arasında sızıntı yaratır.
+drop_implausible_km,6926,6924,2,"km_driven > 1,000,000 (1.5M ve 2.36M km) fiziksel olarak tutarsız."
+parse_units,6924,6924,0,mileage/engine/max_power birimlerinden ayrıştırıldı; max_power '0' veya boş -> NaN (imputer ile doldurulur).
+drop_columns,6924,6924,0,"torque (Nm/kgm/rpm karışık format), name (2058 benzersiz varyant -> brand/model türetildi), year (vehicle_age ile temsil edildi) modelden çıkarıldı."
+drop_feature_space_duplicates,6924,6905,19,"Yalnız varyant adı/torque yazımı farklı, model girdisi + fiyatı birebir aynı kayıtlar; train/test'e bölünürse aynı satır iki tarafta olur."
+derive_is_dealer,6905,6905,0,is_dealer = seller_type != 'Individual' (Dealer + Trustmark Dealer = 1). seller_type sınıflandırmada X'e girmez.

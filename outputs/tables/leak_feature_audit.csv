@@ -1,0 +1,4 @@
+model,n_input_columns,uses_is_dealer,uses_seller_type,uses_selling_price (izinli)
+Baseline (Dummy most_frequent),12,False,False,True
+RandomForest,12,False,False,True
+MLP (ANN),12,False,False,True

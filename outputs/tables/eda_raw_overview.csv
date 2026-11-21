@@ -1,0 +1,14 @@
+,dtype,n_missing,pct_missing,n_unique,example
+name,str,0,0.0,2058,Maruti Swift Dzire VDI
+year,int64,0,0.0,29,2014
+selling_price,int64,0,0.0,677,450000
+km_driven,int64,0,0.0,921,145500
+fuel,str,0,0.0,4,Diesel
+seller_type,str,0,0.0,3,Individual
+transmission,str,0,0.0,2,Manual
+owner,str,0,0.0,5,First Owner
+mileage,str,221,2.72,393,23.4 kmpl
+engine,str,221,2.72,121,1248 CC
+max_power,str,215,2.65,322,74 bhp
+torque,str,222,2.73,441,190Nm@ 2000rpm
+seats,float64,221,2.72,9,5.0

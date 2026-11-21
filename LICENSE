@@ -1,0 +1,43 @@
+Tüm Hakları Saklıdır (All Rights Reserved)
+Copyright (c) 2026 Zwannfrederick
+
+Bu depodaki tüm kaynak kodlar, Jupyter defterleri, ön işleme ve modelleme boru
+hatları, testler, çıktı tabloları ve grafikler aksi yazılı olarak belirtilmedikçe
+telif hakkı koruması altındadır ve Tüm Hakları Saklıdır.
+
+1. Kısıtlamalar:
+   Yazarın açık ve yazılı izni olmaksızın bu çalışmanın tamamının veya herhangi
+   bir bölümünün kopyalanması, çoğaltılması, değiştirilmesi, yeniden dağıtılması,
+   alt lisanslanması, ticari amaçla kullanılması ya da başka bir kişi veya kurum
+   tarafından akademik ödev, dönem projesi veya tez olarak sunulması kesinlikle
+   yasaktır.
+
+2. Akademik Değerlendirme İstisnası:
+   Balıkesir Üniversitesi Bilgisayar Mühendisliği Bölümü BMM4111 — Makine
+   Öğrenmesi dersi kapsamında, yalnızca dersin öğretim üyesi ve değerlendirme
+   görevlilerinin projeyi salt okunur biçimde incelemesine ve yeniden üretilebilirliği
+   doğrulamak amacıyla çalıştırmasına izin verilir.
+
+--------------------------------------------------------------------------------
+
+All Rights Reserved
+Copyright (c) 2026 Zwannfrederick
+
+All source code, Jupyter notebooks, preprocessing and modeling pipelines, tests,
+output tables, and figures in this repository are protected by copyright. All
+rights are strictly reserved unless explicitly stated otherwise in writing.
+
+1. Restrictions:
+   Without prior written permission from the author, no part of this repository
+   may be copied, reproduced, modified, distributed, sublicensed, used for
+   commercial purposes, or submitted as another person's academic assignment,
+   term project, or coursework.
+
+2. Academic Evaluation Exception:
+   Permission is granted solely to the instructor and authorized evaluators of
+   BMM4111 Machine Learning (Department of Computer Engineering, Balikesir
+   University) to inspect and execute the code in read-only scope for grading
+   and reproducibility verification.
+
+BU YAZILIM "OLDUĞU GİBİ" SUNULMAKTADIR; HİÇBİR AÇIK VEYA ZIMNİ GARANTİ VERİLMEZ.
+THIS SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND.

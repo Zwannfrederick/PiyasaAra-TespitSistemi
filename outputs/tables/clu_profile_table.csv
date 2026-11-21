@@ -1,0 +1,5 @@
+cluster,name,n,pct,median_price,price_p10,price_p90,median_age,median_km,median_engine_cc,median_power_bhp,median_mileage,median_seats,pct_automatic,pct_diesel,pct_dealer,top_brands
+0,Ucuz: eski / çok km kompakt,2256,32.7,195000.0,80000.0,335000.0,10.0,90000.0,1199.0,69.0,18.9,5.0,1.9,39.5,4.2,"Maruti 39%, Hyundai 19%, Tata 13%"
+1,Orta: yeni / az km kompakt,3329,48.2,520000.0,300000.0,819999.0,4.0,45000.0,1248.0,81.86,21.9,5.0,7.3,49.7,12.7,"Maruti 38%, Hyundai 24%, Honda 7%"
+2,Orta: dizel aile-ticari MUV,812,11.8,525000.0,250000.0,900000.0,7.0,110000.0,2494.0,102.0,13.93,7.0,2.5,96.2,4.3,"Mahindra 58%, Toyota 19%, Tata 12%"
+3,Premium: güçlü / otomatik,508,7.4,1387500.0,600000.0,3000000.0,4.0,50000.0,2179.0,158.8,15.1,5.0,54.5,82.3,30.7,"Mahindra 20%, Toyota 17%, Mercedes-Benz 9%"

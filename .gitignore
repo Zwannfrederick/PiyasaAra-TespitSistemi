@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+*.pyc
+
+# Yerel rapor taslakları ve belgeler
+RAPOR_TASLAGI.md
+*rapor*.md
+*RAPOR*.md
+*.pdf
+*.docx
+*.doc

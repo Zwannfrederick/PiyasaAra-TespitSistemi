@@ -1,0 +1,11 @@
+brand,model,vehicle_age,km_driven,owner,selling_price,proba_dealer
+BMW,BMW 6,2,22000,First Owner,5500000,0.902
+Mercedes-Benz,Mercedes-Benz GLA,4,70000,First Owner,2000000,0.901
+Isuzu,Isuzu MUX,1,10000,First Owner,2700000,0.863
+Volkswagen,Volkswagen GTI,4,70000,First Owner,800000,0.858
+BMW,BMW 5,7,60000,First Owner,2000000,0.856
+Audi,Audi A4,6,60000,First Owner,1500000,0.855
+BMW,BMW 5,10,60000,First Owner,1000000,0.85
+Toyota,Toyota Yaris,2,25000,First Owner,1100000,0.841
+BMW,BMW X1,9,50000,First Owner,1000000,0.839
+Chevrolet,Chevrolet Cruze,4,67600,First Owner,750000,0.818

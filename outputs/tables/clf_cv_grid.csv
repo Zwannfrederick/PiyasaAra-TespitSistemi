@@ -1,0 +1,10 @@
+model,params,cv_pr_auc,cv_std,cv_train_pr_auc
+Baseline (Dummy most_frequent),{},0.1025,0.0004,0.1025
+RandomForest,"{'model__max_depth': None, 'model__min_samples_leaf': 5}",0.3638,0.0147,0.5673
+RandomForest,"{'model__max_depth': 20, 'model__min_samples_leaf': 5}",0.3624,0.0162,0.5545
+RandomForest,"{'model__max_depth': None, 'model__min_samples_leaf': 1}",0.354,0.0096,1.0
+RandomForest,"{'model__max_depth': 20, 'model__min_samples_leaf': 1}",0.3499,0.0076,0.9983
+MLP (ANN),"{'model__alpha': 0.01, 'model__hidden_layer_sizes': (64,)}",0.3132,0.0228,0.3476
+MLP (ANN),"{'model__alpha': 0.0001, 'model__hidden_layer_sizes': (64,)}",0.3128,0.0223,0.3477
+MLP (ANN),"{'model__alpha': 0.01, 'model__hidden_layer_sizes': (128, 64)}",0.2933,0.062,0.3623
+MLP (ANN),"{'model__alpha': 0.0001, 'model__hidden_layer_sizes': (128, 64)}",0.2925,0.0619,0.3385
