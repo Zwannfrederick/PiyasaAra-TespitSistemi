@@ -5,6 +5,8 @@ Model beyan edilmiş etiketle eğitilir; "Individual" olup yüksek Dealer olası
 Sınıflar dengesiz (~%10 Dealer): model seçimi PR-AUC (average precision) ile, karar eşiği Dealer-F1 için
 yalnız train CV'de ayarlanır.
 """
+import inspect
+
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
@@ -168,8 +170,10 @@ def plot_confusion_matrices(out):
 def plot_pr_curves(out):
     fig, ax = plt.subplots(figsize=(7, 5))
     te = out["test"]
+    use_curve_kw = "curve_kwargs" in inspect.signature(PrecisionRecallDisplay.from_estimator).parameters
     for name, color in zip(out["models"], ["gray", "#33658a", "#e07a2d"]):
+        style = {"curve_kwargs": {"color": color}} if use_curve_kw else {"color": color}
         PrecisionRecallDisplay.from_estimator(out["models"][name], te[C.CLF_FEATURES], te[C.TARGET_CLF],
-                                              ax=ax, name=name, curve_kwargs={"color": color})
+                                              ax=ax, name=name, **style)
     ax.set(title="Precision-Recall eğrisi (test, pozitif sınıf = Dealer)", xlabel="Recall", ylabel="Precision")
     C.save_fig(fig, "clf_pr_curves")

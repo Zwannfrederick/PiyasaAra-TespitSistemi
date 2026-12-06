@@ -35,7 +35,7 @@ jupyter nbconvert --to notebook --execute --inplace notebooks/bmm4111_used_car_m
 python -m unittest discover tests
 ```
 
-Colab: `!git clone https://github.com/Zwannfrederick/PiyasaAra-TespitSistemi.git`, `%cd PiyasaAra-TespitSistemi`, `!pip install -r requirements.txt`, ardından defteri baştan çalıştırın.
+Colab: [Open in Colab](https://colab.research.google.com/github/Zwannfrederick/PiyasaAra-TespitSistemi/blob/main/notebooks/bmm4111_used_car_ml.ipynb) bağlantısıyla defteri açıp **Runtime → Run all** çalıştırın (ilk hücre repoyu otomatik klonlar).
 
 ## Proje yapısı
 
